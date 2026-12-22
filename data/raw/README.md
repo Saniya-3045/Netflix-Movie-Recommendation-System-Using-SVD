@@ -2,9 +2,16 @@
 
 The original Netflix Prize ratings dataset is approximately 500 MB and is not included in this GitHub repository due to its large file size.
 
-To run the complete project, download the original dataset from the Netflix Prize dataset source and place the required file in this folder.
+### Dataset Source
+Download the Netflix Prize Dataset from the official [Netflix Prize website](https://www.netflixprize.com/).
 
-**Expected file:**
+### Required File
 - `combined_data_1.txt`
 
-Make sure the dataset is available locally before running the notebook cells that require it.
+### Instructions
+1. Download the Netflix Prize dataset.
+2. Extract `combined_data_1.txt`.
+3. Place the file inside this `data/raw/` folder.
+4. Run the notebook to perform data preprocessing and model development.
+
+**Note:** The cleaned ratings dataset is generated during preprocessing and is not included in this repository.
